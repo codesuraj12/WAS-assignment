@@ -26,16 +26,26 @@
     <div class="absolute inset-0 bg-black/20"></div>
 
     <!-- Navbar -->
-    <nav class="sticky top-0 z-20 flex items-center justify-between px-14 py-6 text-white transition-all duration-200 ease-in " id="navbar">
+
+    <nav class="sticky top-0 z-20 flex items-center justify-between px-6 md:px-14 py-4 md:py-6 text-white transition-all duration-200 ease-in " id="navbar">
       <div class="text-2xl font-bold">
         <img src="logo-6.png" alt="logo">
       </div>
-      <ul class="flex space-x-8 text-sm font-semibold ">
-        <li class="cursor-pointer  transition-all duration-200 ease-in hover:text-blue-500 flex items-center gap-2">
-           <span>
-Travel Insurance
-           </span> 
-<i class="fa-solid fa-angle-down leading-none"></i>
+
+
+
+      <ul class="hidden md:flex space-x-8 text-sm font-semibold ">
+        <li class="relative ">
+             <button
+        id="megaBtn"
+        class="flex items-center gap-2 cursor-pointer  transition-all duration-200 ease-in  hover:text-blue-500 focus:outline-none"
+      >
+        <span>Travel Insurance</span>
+        <i
+          id="megaIcon"
+          class="fa-solid fa-angle-down text-xs leading-none transition-transform duration-200"
+        ></i>
+      </button>
         </li>
         <li class="cursor-pointer transition-all duration-200 ease-in hover:text-blue-500 flex items-center gap-2">
             
@@ -46,7 +56,96 @@ Travel Insurance
             <i class="fa-solid fa-angle-down leading-none"></i>
         </li>
       </ul>
+
+<!-- Mobile Menu -->
+<div
+  id="mobileMenu"
+  class="hidden fixed inset-0 bg-white z-40 p-6 text-black"
+>
+  <div class="flex justify-between items-center mb-6">
+    <img src="logo-6.png" class="h-8" />
+    <button id="closeMobileMenu" class="text-xl">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- Travel Insurance -->
+  <div>
+    <button
+      id="mobileTravelBtn"
+      class="w-full flex justify-between items-center py-3 font-semibold text-red-500"
+    >
+      Travel Insurance
+      <i id="mobileTravelIcon" class="fa-solid fa-angle-up"></i>
+    </button>
+
+    <ul id="mobileTravelMenu" class="pl-4 space-y-2 text-sm">
+      <li>Plans</li>
+      <li>Upgrades</li>
+      <li>Traveller Type</li>
+      <li>Trip Type</li>
+      <li>Benefits</li>
+    </ul>
+  </div>
+
+  <div class="py-3 font-semibold">Emergency Assistance</div>
+  <div class="py-3 font-semibold">Customer Service</div>
+</div>
+
+
+
+       <!-- Mobile Menu Button -->
+  <button id="mobileMenuBtn" class="md:hidden text-xl">
+    <i class="fa-solid fa-bars"></i>
+  </button>
     </nav>
+
+
+<!-- megamenu -->
+
+
+<div
+  id="megaMenu"
+  class="hidden top-20 absolute left-0 w-full bg-white text-black shadow-xl z-20"
+>
+  <div class="max-w-7xl mx-auto px-14 py-10 grid grid-cols-4 gap-8">
+
+    <!-- Image -->
+    <div class="col-span-1">
+      <img
+        src="image 1.png"
+        alt="family"
+        class="rounded-lg"
+      />
+    </div>
+
+    <!-- Content -->
+    <div class="col-span-2">
+      <h3 class="text-lg font-semibold mb-2">Travel Insurance</h3>
+      <p class="text-sm text-gray-600 mb-4">
+     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam gravida tincidunt mi, in bibendum sapien pellentesque vitae. Vestibulum quis purus neque. Nam condimentum in lorem id facilisis.
+      </p>
+      <button class="bg-yellow-400 px-6 py-2 text-sm font-semibold rounded">
+        GET A QUOTE
+      </button>
+    </div>
+
+    <!-- Links -->
+    <div class="col-span-1">
+      <ul class="space-y-3 text-sm font-medium">
+        <li class="hover:text-blue-500 cursor-pointer">Plans</li>
+        <li class="hover:text-blue-500 cursor-pointer">Upgrades</li>
+        <li class="hover:text-blue-500 cursor-pointer">Traveller Type</li>
+        <li class="hover:text-blue-500 cursor-pointer">Trip Type</li>
+        <li class="hover:text-blue-500 cursor-pointer">Benefits</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+
 
     <div class="relative z-10 flex flex-col items-center justify-center text-center px-4 mt-10">
       <p class="text-sm tracking-widest text-gray-800 uppercase">
